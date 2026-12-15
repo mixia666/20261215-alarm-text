@@ -1,4 +1,8 @@
-"""The 5 A.M. Alarm Clock Text-Off — one smug text from the nightstand."""
+"""The 5 A.M. Alarm Clock Text-Off — one smug text from the nightstand.
+
+The joke: the clock negotiates like a hostage-taker, and the ransom is
+simply being vertical.
+"""
 import os
 
 LINE = (
